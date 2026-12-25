@@ -545,7 +545,7 @@ export default function Home() {
           </span>
 
           <p className="text-[8px] tracking-[0.2em] text-[#625d59] sm:text-[10px] sm:tracking-[0.25em]">
-            NKVERSE © 2026 · HİKÂYELERİN DİJİTAL EVRENİ
+           2026 
           </p>
         </div>
       </footer>
